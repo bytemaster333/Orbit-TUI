@@ -1,0 +1,26 @@
+[package]
+name = "orbit-tui"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# UI and Terminal
+ratatui = "0.26.1"
+crossterm = { version = "0.27.0", features = ["event-stream"] }
+
+# Async
+tokio = { version = "1.36.0", features = ["full"] }
+futures = "0.3.30"
+
+# CLI
+clap = { version = "4.5.1", features = ["derive"] }
+
+# RPC/Network
+reqwest = { version = "0.11.24", features = ["json"] }
+serde = { version = "1.0.197", features = ["derive"] }
+serde_json = "1.0.114"
+
+# Utilities
+anyhow = "1.0.80"
+chrono = "0.4.34"
+rand = "0.8.5"
